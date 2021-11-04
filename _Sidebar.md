@@ -1,6 +1,7 @@
 * [[home]]
 * [[Vector.h]]
   * [[VECTOR operator*(VECTOR v, float f)]]
+  * [[VECTOR operator*(float f, VECTOR v)]]
 * [[ShowGrid.h]]
   * [[SetGridColor]]
   * [[MakeGrid]]
