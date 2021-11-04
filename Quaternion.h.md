@@ -3,7 +3,7 @@
 
 # Public関数
 
-|Identity|回転無しを表す|
+|[[Identity]]|回転無しを表す|
 ----|----
 |[[RotationQuaternion]]|回転クォータニオン。軸の Vec3 axis で double radian 回転する|
 |[[QuaternionToMatrix]]|クォータニオンから回転行列変換を行う|
