@@ -21,6 +21,6 @@ while (ProcessMessage() == 0)
 ```
 
 # Public関数
-| SetGridColor|デバッグ用のグリッド線の色を設定 |
+| [[SetGridColor]] | デバッグ用のグリッド線の色を設定 |
 ----|----
 |MakeGrid|デバッグ用のグリッド線を作成|
