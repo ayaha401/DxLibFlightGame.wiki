@@ -9,3 +9,7 @@
   * [[MakeGrid]]
 * [[Quaternion.h]]
   * [[RotationQuaternion]]
+  * [[QuaternionToMatrix]]
+  * [[Dot]]
+  * [[QUATERNION operator*(QUATERNION lhs, QUATERNION rhs)]]
+  * [[VECTOR operator*(QUATERNION rotation, VECTOR point)]]
