@@ -1,6 +1,8 @@
 # MakeGrid
 
+```cpp
 void MakeGrid(BOOL useZBuffer, int lineNum, float lineArea)
+```
 
 ## パラメータ
 
