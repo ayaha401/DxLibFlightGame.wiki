@@ -8,6 +8,7 @@
   * [[SetGridColor]]
   * [[MakeGrid]]
 * [[Quaternion.h]]
+  * [[Identity]]
   * [[RotationQuaternion]]
   * [[QuaternionToMatrix]]
   * [[Dot]]
