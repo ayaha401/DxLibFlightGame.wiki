@@ -30,6 +30,6 @@ while (ProcessMessage() == 0)
 |Down|VGet(0, -1, 0) と同じ意味|
 
 # オペレーター
-|VECTOR operator*(VECTOR v, float f)|VECTOR * floatを可能にします|
+|[[VECTOR operator*(VECTOR v, float f)]]|VECTOR * floatを可能にします|
 ----|----
-|VECTOR operator*(float f, VECTOR v)|float * VECTORを可能にします|
+|[[VECTOR operator*(float f, VECTOR v)]]|float * VECTORを可能にします|
