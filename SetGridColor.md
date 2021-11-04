@@ -1,6 +1,7 @@
 # ShowGrid.SetGridColor
-
+```cpp
 void SetGridColor(int red, int green, int blue)
+```
 
 ## パラメータ
 |red|赤色|
