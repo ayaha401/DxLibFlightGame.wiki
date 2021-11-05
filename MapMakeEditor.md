@@ -1,0 +1,4 @@
+# MapMakeEditor
+
+MapのオブジェクトをUnityを使用し視覚的に分かりやすく配置<br>
+そしてTransform情報をtxtに書き出すEditor拡張
